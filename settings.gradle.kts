@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Campsite Commander app"
+rootProject.name = "Campsite-Commander-app"
 include(":app")

@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.campsitecommanderapp"
+    namespace = "com.example.campsite_commander_app"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.campsitecommanderapp"
+        applicationId = "com.example.campsite_commander_app"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

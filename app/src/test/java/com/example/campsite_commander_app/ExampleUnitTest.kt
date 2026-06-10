@@ -1,4 +1,4 @@
-package com.example.campsitecommanderapp
+package com.example.campsite_commander_app
 
 import org.junit.Test
 
