@@ -1,0 +1,68 @@
+<!-- Detail screen: full item info + back button -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:gravity="top"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Item name (large heading) -->
+    <TextView
+        android:id="@+id/tvDetailName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Item Name"
+        android:textColor="#2196F3"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <!-- Category -->
+    <TextView
+        android:id="@+id/tvDetailCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Category: —"
+        android:textColor="#2196F3"
+        android:textSize="16sp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Quantity -->
+    <TextView
+        android:id="@+id/tvDetailQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Quantity: —"
+        android:textColor="#03A9F4"
+        android:textSize="16sp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Notes / comments -->
+    <TextView
+        android:id="@+id/tvDetailComment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="Notes: —"
+        android:textColor="#2196F3"
+        android:textSize="16sp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Back to Base button -->
+    <Button
+        android:id="@+id/btnBackToBase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#81667880"
+        android:backgroundTint="#3A3838"
+        android:text="⬅ Back to Base"
+        android:textColor="#40C4FF"
+        tools:ignore="HardcodedText,VisualLintButtonSize" />
+
+</LinearLayout>
