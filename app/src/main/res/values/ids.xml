@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="listView" type="id">listView</item>
+    <item name="tvTotal" type="id">tvTotal</item>
+    <item name="etItemName" type="id">etItemName</item>
+    <item name="spinnerCategory" type="id">spinnerCategory</item>
+    <item name="etQuantity" type="id">etQuantity</item>
+    <item name="etComment" type="id">etComment</item>
+    <item name="btnAddGear" type="id">btnAddGear</item>
+    <item name="switchDarkMode" type="id">switchDarkMode</item>
+    <item name="tvLogo" type="id">tvLogo</item>
+    <item name="main" type="id">main</item>
+    <item name="tvDetailName" type="id">tvDetailName</item>
+    <item name="tvDetailCategory" type="id">tvDetailCategory</item>
+    <item name="tvDetailQuantity" type="id">tvDetailQuantity</item>
+    <item name="tvDetailComment" type="id">tvDetailComment</item>
+    <item name="btnBackToBase" type="id">btnBackToBase</item>
+</resources>
