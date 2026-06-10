@@ -1,4 +1,4 @@
-// Student Number: st10517110 Full Name: Youssef Emad Shawky Elshazly
+// Student Number: st10517110 Full Name: Youssef Emad Shawky Elyshay
 package com.example.campsite_commander_app
 
 import android.annotation.SuppressLint
@@ -15,6 +15,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class MainActivity (toMutableList: Any.() -> Unit): AppCompatActivity() {
+    // UI components for adding and displaying shopping list items
     private lateinit var listView: ListView
     private lateinit var tvTotal: TextView
     private lateinit var etItem: EditText
