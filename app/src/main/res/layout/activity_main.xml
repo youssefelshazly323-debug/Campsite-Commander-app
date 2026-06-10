@@ -1,19 +1,110 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<!-- Main screen: add gear form and list and total -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:ignore="VisualLintBounds">
 
+    <!-- Title -->
     <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Campsite Commander"
+        android:textColor="#2196F3"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText,HardcodedText and VisualLintSystemUi,VisualLintSystemUi" />
+
+    <!-- Dark mode toggle -->
+    <Switch
+        android:id="@+id/switchDarkMode"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:layout_marginBottom="12dp"
+        android:minHeight="48dp"
+        android:text="Dark Mode"
+        android:textColor="#0277BD"
+        tools:ignore="HardcodedText,HardcodedText and UseSwitchCompatOrMaterialXml,UseSwitchCompatOrMaterialXml" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <!-- Item name input -->
+    <EditText
+        android:id="@+id/etItemName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:hint="Item name"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:textColor="#2196F3"
+        tools:ignore="Autofill,Autofill and HardcodedText,HardcodedText,VisualLintTextFieldSize" />
+
+    <!-- Category spinner -->
+    <Spinner
+        android:id="@+id/spinnerCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:minHeight="48dp" />
+
+    <!-- Quantity input -->
+    <EditText
+        android:id="@+id/etQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:autofillHints=""
+        android:hint="Quantity"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:textColor="#2196F3"
+        android:textColorHint="#8D6E63"
+        tools:ignore="Autofill and HardcodedText,HardcodedText,VisualLintTextFieldSize" />
+
+    <!-- Notes / comment input -->
+    <EditText
+        android:id="@+id/etComment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:hint="comments"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:textAlignment="viewStart"
+        android:textColor="#2196F3"
+        tools:ignore="Autofill,HardcodedText,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+
+    <!-- Add Gear button -->
+
+    <!-- Total items packed counter -->
+    <Button
+        android:id="@+id/btnAddGear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:background="#6230332D"
+        android:text="Add Gear"
+        android:textColor="#0D47A1"
+        tools:ignore="HardcodedText,VisualLintButtonSize,TextContrastCheck" />
+
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Total items packed: 0"
+        android:textColor="#2196F3"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <!-- Gear list — takes remaining space -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF" />
+
+</LinearLayout>
